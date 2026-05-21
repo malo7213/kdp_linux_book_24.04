@@ -434,7 +434,7 @@
 - **Qualität:** offizielle Projektseiten
 
 ### [REF-057] VLC, Kdenlive, Audacity – Video & Audio Ubuntu
-- **URL:** https://itsfoss.gitlab.io/post/how-to-install-vlc-media-player-on-ubuntu-2404-2204-or-2004/
+- **URL:** https://www.videolan.org/vlc/download-ubuntu.html
 - **Abgerufen:** 2026-04-27
 - **Kapitel:** Kapitel 7 – Medienwiedergabe & Grafik
 - **Relevanz:** VLC: universeller Mediaplayer (alle Formate, Hardware-Dekodierung), `sudo apt install vlc` oder Snap; Kdenlive: Video-Editor (Premiere-Elements-Alternative), Snap empfohlen (`sudo snap install kdenlive`), Timeline-Editing, Effekte, Farbkorrektur; Audacity 3.4.2 (Ubuntu-Repo) oder Snap für neuere Version (`sudo snap install audacity`): Mehrspuraufnahme, Noise Reduction, Exporte; Windows-Analogien: VLC=VLC, Kdenlive=Premiere Elements/DaVinci Lite, Audacity=Audacity
